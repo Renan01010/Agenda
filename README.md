@@ -2,6 +2,8 @@
 
 Sistema web corporativo para reserva de salas com geração de código de acesso e validação pelo porteiro.
 
+Documetação em: https://renantelesdeoliveira.atlassian.net/wiki/x/AQAF
+
 ---
 
 ## 📋 Sumário
